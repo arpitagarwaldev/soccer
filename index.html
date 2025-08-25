@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booster Soccer</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap');
+        
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            font-family: 'Orbitron', monospace;
+            overflow: hidden;
+        }
+        
+        canvas {
+            border: 4px solid #00ff88;
+            border-radius: 15px;
+            box-shadow: 0 0 30px rgba(0, 255, 136, 0.5), inset 0 0 20px rgba(0, 0, 0, 0.3);
+            background: radial-gradient(ellipse at center, #2d5a3d 0%, #1a3d26 100%);
+        }
+        
+        .ui {
+            position: absolute;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: #00ff88;
+            font-size: 28px;
+            font-weight: 900;
+            text-shadow: 0 0 10px rgba(0, 255, 136, 0.8);
+            text-align: center;
+        }
+        
+        .controls {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: #00ff88;
+            text-align: center;
+            font-size: 14px;
+            text-shadow: 0 0 5px rgba(0, 255, 136, 0.6);
+        }
+        
+        .game-title {
+            font-size: 36px;
+            background: linear-gradient(45deg, #00ff88, #00ccff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="ui">
+        <div class="game-title">⚽ BOOSTER SOCCER ⚽</div>
+        <div id="timer">⏱️ Time: 90s</div>
+        <div id="score">🏆 Score: 0-0</div>
+    </div>
+    <canvas id="gameCanvas" width="800" height="600"></canvas>
+    <div class="controls">
+        <div>Player 1: WASD + Space | Player 2: IJKL + U | Player 3: Arrows + Enter</div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
